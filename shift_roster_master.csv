@@ -1,0 +1,335 @@
+shift_id,unit,supervisor_experience_years,crew_size
+SHIFT-0001,Tank Farm,13,7
+SHIFT-0002,Packaging Line,21,5
+SHIFT-0003,Reactor Bay,7,9
+SHIFT-0004,Packaging Line,18,10
+SHIFT-0005,Packaging Line,17,7
+SHIFT-0006,Utilities,,6
+SHIFT-0007,Tank Farm,13,14
+SHIFT-0008,Reactor Bay,,6
+SHIFT-0009,Utilities,19,6
+SHIFT-0010,Reactor Bay,13,12
+SHIFT-0011,Tank Farm,19,10
+SHIFT-0012,Tank Farm,16,8
+SHIFT-0013,Utilities,20,12
+SHIFT-0014,Utilities,23,13
+SHIFT-0015,Tank Farm,8,6
+SHIFT-0016,Reactor Bay,22,3
+SHIFT-0017,Tank Farm,21,5
+SHIFT-0018,Tank Farm,7,10
+SHIFT-0019,Utilities,3,10
+SHIFT-0020,Utilities,18,5
+SHIFT-0021,Reactor Bay,22,14
+SHIFT-0022,Tank Farm,13,10
+SHIFT-0023,Packaging Line,19,5
+SHIFT-0024,Utilities,4,3
+SHIFT-0025,Reactor Bay,22,12
+SHIFT-0026,Packaging Line,3,6
+SHIFT-0027,Utilities,7,13
+SHIFT-0028,Packaging Line,7,14
+SHIFT-0029,Reactor Bay,12,14
+SHIFT-0030,Utilities,7,8
+SHIFT-0031,Packaging Line,1,3
+SHIFT-0032,Tank Farm,18,3
+SHIFT-0033,Reactor Bay,22,3
+SHIFT-0034,Utilities,16,12
+SHIFT-0035,Reactor Bay,1,12
+SHIFT-0036,Packaging Line,1,4
+SHIFT-0037,Tank Farm,16,5
+SHIFT-0038,Reactor Bay,24,14
+SHIFT-0039,Reactor Bay,,14
+SHIFT-0040,Tank Farm,6,4
+SHIFT-0041,Reactor Bay,15,6
+SHIFT-0042,Utilities,23,8
+SHIFT-0043,Packaging Line,23,6
+SHIFT-0044,Tank Farm,17,9
+SHIFT-0045,Packaging Line,7,5
+SHIFT-0046,Tank Farm,18,11
+SHIFT-0047,Packaging Line,7,6
+SHIFT-0048,Packaging Line,11,8
+SHIFT-0049,Reactor Bay,8,8
+SHIFT-0050,Utilities,23,5
+SHIFT-0051,Reactor Bay,16,9
+SHIFT-0052,Reactor Bay,5,11
+SHIFT-0053,Packaging Line,1,11
+SHIFT-0054,Reactor Bay,19,11
+SHIFT-0055,Utilities,12,13
+SHIFT-0056,Packaging Line,1,9
+SHIFT-0057,Packaging Line,24,12
+SHIFT-0058,Reactor Bay,12,11
+SHIFT-0059,Packaging Line,21,12
+SHIFT-0060,Utilities,10,4
+SHIFT-0061,Packaging Line,4,6
+SHIFT-0062,Tank Farm,16,12
+SHIFT-0063,Tank Farm,2,9
+SHIFT-0064,Tank Farm,21,9
+SHIFT-0065,Utilities,23,7
+SHIFT-0066,Packaging Line,3,5
+SHIFT-0067,Reactor Bay,14,10
+SHIFT-0068,Reactor Bay,16,9
+SHIFT-0069,Utilities,23,8
+SHIFT-0070,Utilities,6,11
+SHIFT-0071,Reactor Bay,7,3
+SHIFT-0072,Packaging Line,13,5
+SHIFT-0073,Utilities,13,7
+SHIFT-0074,Utilities,18,6
+SHIFT-0075,Tank Farm,,8
+SHIFT-0076,Packaging Line,5,8
+SHIFT-0077,Tank Farm,,6
+SHIFT-0078,Packaging Line,1,3
+SHIFT-0079,Utilities,6,12
+SHIFT-0080,Tank Farm,23,6
+SHIFT-0081,Packaging Line,23,5
+SHIFT-0082,Utilities,23,10
+SHIFT-0083,Tank Farm,18,12
+SHIFT-0084,Utilities,8,5
+SHIFT-0085,Reactor Bay,11,13
+SHIFT-0086,Reactor Bay,2,7
+SHIFT-0087,Reactor Bay,5,10
+SHIFT-0088,Tank Farm,9,13
+SHIFT-0089,Utilities,22,7
+SHIFT-0090,Tank Farm,21,14
+SHIFT-0091,Reactor Bay,12,12
+SHIFT-0092,Tank Farm,5,10
+SHIFT-0093,Packaging Line,2,10
+SHIFT-0094,Reactor Bay,12,10
+SHIFT-0095,Packaging Line,8,14
+SHIFT-0096,Tank Farm,2,8
+SHIFT-0097,Utilities,12,9
+SHIFT-0098,Reactor Bay,12,11
+SHIFT-0099,Packaging Line,6,7
+SHIFT-0100,Reactor Bay,15,3
+SHIFT-0101,Tank Farm,7,4
+SHIFT-0102,Utilities,11,8
+SHIFT-0103,Utilities,9,14
+SHIFT-0104,Utilities,4,5
+SHIFT-0105,Utilities,11,6
+SHIFT-0106,Utilities,17,4
+SHIFT-0107,Utilities,5,13
+SHIFT-0108,Packaging Line,,11
+SHIFT-0109,Packaging Line,25,7
+SHIFT-0110,Reactor Bay,22,10
+SHIFT-0111,Packaging Line,6,13
+SHIFT-0112,Reactor Bay,14,4
+SHIFT-0113,Reactor Bay,8,12
+SHIFT-0114,Tank Farm,17,4
+SHIFT-0115,Packaging Line,21,13
+SHIFT-0116,Reactor Bay,7,9
+SHIFT-0117,Packaging Line,18,12
+SHIFT-0118,Utilities,1,6
+SHIFT-0119,Utilities,22,3
+SHIFT-0120,Packaging Line,24,4
+SHIFT-0121,Tank Farm,9,5
+SHIFT-0122,Reactor Bay,19,11
+SHIFT-0123,Packaging Line,21,10
+SHIFT-0124,Reactor Bay,18,10
+SHIFT-0125,Utilities,10,10
+SHIFT-0126,Reactor Bay,1,10
+SHIFT-0127,Tank Farm,15,13
+SHIFT-0128,Tank Farm,17,5
+SHIFT-0129,Packaging Line,7,6
+SHIFT-0130,Packaging Line,3,7
+SHIFT-0131,Tank Farm,2,3
+SHIFT-0132,Tank Farm,8,13
+SHIFT-0133,Packaging Line,4,3
+SHIFT-0134,Tank Farm,2,6
+SHIFT-0135,Tank Farm,23,6
+SHIFT-0136,Utilities,12,13
+SHIFT-0137,Reactor Bay,15,4
+SHIFT-0138,Tank Farm,3,4
+SHIFT-0139,Reactor Bay,14,12
+SHIFT-0140,Utilities,1,7
+SHIFT-0141,Packaging Line,23,14
+SHIFT-0142,Utilities,20,7
+SHIFT-0143,Utilities,16,7
+SHIFT-0144,Reactor Bay,,11
+SHIFT-0145,Packaging Line,18,12
+SHIFT-0146,Reactor Bay,2,13
+SHIFT-0147,Tank Farm,16,14
+SHIFT-0148,Packaging Line,13,6
+SHIFT-0149,Reactor Bay,1,13
+SHIFT-0150,Packaging Line,9,13
+SHIFT-0151,Reactor Bay,22,9
+SHIFT-0152,Reactor Bay,17,13
+SHIFT-0153,Utilities,9,8
+SHIFT-0154,Reactor Bay,19,13
+SHIFT-0155,Reactor Bay,22,6
+SHIFT-0156,Packaging Line,2,4
+SHIFT-0157,Reactor Bay,22,3
+SHIFT-0158,Reactor Bay,6,5
+SHIFT-0159,Tank Farm,11,3
+SHIFT-0160,Packaging Line,10,5
+SHIFT-0161,Reactor Bay,4,3
+SHIFT-0162,Tank Farm,3,9
+SHIFT-0163,Packaging Line,21,5
+SHIFT-0164,Packaging Line,11,4
+SHIFT-0165,Tank Farm,11,9
+SHIFT-0166,Utilities,9,4
+SHIFT-0167,Tank Farm,4,5
+SHIFT-0168,Tank Farm,,5
+SHIFT-0169,Tank Farm,16,10
+SHIFT-0170,Reactor Bay,6,11
+SHIFT-0171,Reactor Bay,19,5
+SHIFT-0172,Tank Farm,8,14
+SHIFT-0173,Packaging Line,21,4
+SHIFT-0174,Utilities,22,14
+SHIFT-0175,Packaging Line,12,4
+SHIFT-0176,Reactor Bay,7,6
+SHIFT-0177,Packaging Line,23,6
+SHIFT-0178,Tank Farm,25,9
+SHIFT-0179,Reactor Bay,24,6
+SHIFT-0180,Tank Farm,8,7
+SHIFT-0181,Tank Farm,6,9
+SHIFT-0182,Tank Farm,13,5
+SHIFT-0183,Tank Farm,5,14
+SHIFT-0184,Reactor Bay,17,8
+SHIFT-0185,Utilities,5,6
+SHIFT-0186,Packaging Line,21,8
+SHIFT-0187,Tank Farm,6,10
+SHIFT-0188,Tank Farm,21,4
+SHIFT-0189,Utilities,11,7
+SHIFT-0190,Reactor Bay,4,7
+SHIFT-0191,Tank Farm,20,14
+SHIFT-0192,Utilities,1,10
+SHIFT-0193,Tank Farm,23,7
+SHIFT-0194,Packaging Line,21,9
+SHIFT-0195,Tank Farm,18,6
+SHIFT-0196,Utilities,15,12
+SHIFT-0197,Utilities,25,12
+SHIFT-0198,Packaging Line,23,5
+SHIFT-0199,Packaging Line,1,6
+SHIFT-0200,Tank Farm,4,7
+SHIFT-0201,Utilities,21,5
+SHIFT-0202,Reactor Bay,12,9
+SHIFT-0203,Reactor Bay,15,13
+SHIFT-0204,Tank Farm,2,7
+SHIFT-0205,Utilities,20,4
+SHIFT-0206,Reactor Bay,15,7
+SHIFT-0207,Reactor Bay,12,3
+SHIFT-0208,Utilities,14,6
+SHIFT-0209,Packaging Line,17,7
+SHIFT-0210,Utilities,10,9
+SHIFT-0211,Packaging Line,5,11
+SHIFT-0212,Packaging Line,23,11
+SHIFT-0213,Utilities,10,9
+SHIFT-0214,Reactor Bay,18,10
+SHIFT-0215,Reactor Bay,13,3
+SHIFT-0216,Reactor Bay,13,9
+SHIFT-0217,Reactor Bay,17,10
+SHIFT-0218,Utilities,22,14
+SHIFT-0219,Packaging Line,10,5
+SHIFT-0220,Reactor Bay,20,4
+SHIFT-0221,Tank Farm,13,9
+SHIFT-0222,Utilities,5,3
+SHIFT-0223,Reactor Bay,7,5
+SHIFT-0224,Tank Farm,4,11
+SHIFT-0225,Packaging Line,12,11
+SHIFT-0226,Utilities,23,10
+SHIFT-0227,Utilities,24,12
+SHIFT-0228,Utilities,17,10
+SHIFT-0229,Tank Farm,19,5
+SHIFT-0230,Packaging Line,1,14
+SHIFT-0231,Reactor Bay,10,3
+SHIFT-0232,Reactor Bay,17,6
+SHIFT-0233,Packaging Line,8,5
+SHIFT-0234,Packaging Line,16,9
+SHIFT-0235,Reactor Bay,16,11
+SHIFT-0236,Reactor Bay,19,4
+SHIFT-0237,Packaging Line,17,7
+SHIFT-0238,Reactor Bay,20,11
+SHIFT-0239,Reactor Bay,12,6
+SHIFT-0240,Tank Farm,22,9
+SHIFT-0241,Reactor Bay,,13
+SHIFT-0242,Reactor Bay,9,14
+SHIFT-0243,Utilities,18,6
+SHIFT-0244,Packaging Line,25,13
+SHIFT-0245,Packaging Line,18,5
+SHIFT-0246,Utilities,6,8
+SHIFT-0247,Reactor Bay,6,6
+SHIFT-0248,Reactor Bay,18,3
+SHIFT-0249,Utilities,7,6
+SHIFT-0250,Reactor Bay,14,13
+SHIFT-0251,Tank Farm,1,7
+SHIFT-0252,Tank Farm,5,5
+SHIFT-0253,Tank Farm,13,14
+SHIFT-0254,Reactor Bay,1,8
+SHIFT-0255,Utilities,5,9
+SHIFT-0256,Tank Farm,16,7
+SHIFT-0257,Reactor Bay,23,10
+SHIFT-0258,Reactor Bay,7,13
+SHIFT-0259,Packaging Line,3,11
+SHIFT-0260,Tank Farm,22,11
+SHIFT-0261,Reactor Bay,18,8
+SHIFT-0262,Packaging Line,24,13
+SHIFT-0263,Tank Farm,5,6
+SHIFT-0264,Reactor Bay,2,14
+SHIFT-0265,Packaging Line,20,12
+SHIFT-0266,Reactor Bay,24,13
+SHIFT-0267,Tank Farm,14,11
+SHIFT-0268,Reactor Bay,,8
+SHIFT-0269,Reactor Bay,18,10
+SHIFT-0270,Tank Farm,24,8
+SHIFT-0271,Packaging Line,24,10
+SHIFT-0272,Utilities,20,6
+SHIFT-0273,Packaging Line,16,5
+SHIFT-0274,Reactor Bay,2,10
+SHIFT-0275,Tank Farm,21,4
+SHIFT-0276,Packaging Line,2,4
+SHIFT-0277,Tank Farm,20,6
+SHIFT-0278,Reactor Bay,,3
+SHIFT-0279,Reactor Bay,19,14
+SHIFT-0280,Packaging Line,23,14
+SHIFT-0281,Reactor Bay,7,6
+SHIFT-0282,Utilities,12,11
+SHIFT-0283,Utilities,14,5
+SHIFT-0284,Utilities,15,13
+SHIFT-0285,Utilities,10,8
+SHIFT-0286,Utilities,13,10
+SHIFT-0287,Reactor Bay,24,9
+SHIFT-0288,Reactor Bay,21,7
+SHIFT-0289,Tank Farm,21,10
+SHIFT-0290,Tank Farm,13,5
+SHIFT-0291,Packaging Line,3,3
+SHIFT-0292,Utilities,16,9
+SHIFT-0293,Reactor Bay,5,7
+SHIFT-0294,Tank Farm,21,8
+SHIFT-0295,Packaging Line,3,11
+SHIFT-0296,Reactor Bay,2,14
+SHIFT-0297,Packaging Line,20,6
+SHIFT-0298,Packaging Line,10,5
+SHIFT-0299,Packaging Line,6,6
+SHIFT-0300,Tank Farm,6,9
+SHIFT-0301,Reactor Bay,7,11
+SHIFT-0302,Packaging Line,5,3
+SHIFT-0303,Packaging Line,25,12
+SHIFT-0304,Packaging Line,21,10
+SHIFT-0305,Reactor Bay,10,8
+SHIFT-0306,Packaging Line,25,14
+SHIFT-0307,Utilities,15,14
+SHIFT-0308,Tank Farm,13,8
+SHIFT-0309,Reactor Bay,3,5
+SHIFT-0310,Utilities,25,5
+SHIFT-0311,Reactor Bay,16,12
+SHIFT-0312,Utilities,7,7
+SHIFT-0313,Utilities,16,12
+SHIFT-0314,Utilities,8,11
+SHIFT-0315,Utilities,20,8
+SHIFT-0316,Reactor Bay,10,5
+SHIFT-0317,Reactor Bay,25,6
+SHIFT-0318,Tank Farm,7,3
+SHIFT-0319,Tank Farm,12,14
+SHIFT-0320,Tank Farm,2,13
+SHIFT-0321,Reactor Bay,16,14
+SHIFT-0322,Tank Farm,19,9
+SHIFT-0323,Packaging Line,7,14
+SHIFT-0324,Reactor Bay,15,8
+SHIFT-0325,Utilities,9,3
+SHIFT-0326,Packaging Line,14,5
+SHIFT-0327,Utilities,18,5
+SHIFT-0328,Tank Farm,8,13
+SHIFT-0329,Packaging Line,24,6
+SHIFT-0330,Tank Farm,16,5
+SHIFT-0331,Reactor Bay,15,6
+SHIFT-0332,Tank Farm,3,9
+SHIFT-0333,Reactor Bay,15,9
+SHIFT-0334,Reactor Bay,9,4
